@@ -1,0 +1,8 @@
+\.git
+^/\.gitignore
+^/\.stow-local-ignore
+^/README\.md
+^/install\.sh
+^/\.config/git/local
+\.DS_Store
+\.zshrc\.local

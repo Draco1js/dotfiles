@@ -1,2 +1,13 @@
-.config/tmux/plugins
+# Apps write into ~/.config: track only the ones listed here.
+.config/*
+!.config/ghostty/
+!.config/git/
+!.config/neofetch/
+!.config/nvim/
+!.config/tmux/
+
+.config/git/local
+.config/tmux/plugins/
+.zshrc.local
+.DS_Store
 .DS_STORE

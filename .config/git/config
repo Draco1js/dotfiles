@@ -18,7 +18,7 @@
   interHunkContext = 10
 
 [pager]
-  diff = diff-so-fancy | $PAGER
+  diff = diff-so-fancy | less --tabs=4 -RFX
   branch = false
   tag = false
 
@@ -69,3 +69,8 @@
 
 [tag]
   sort = -taggerdate
+
+# Identity, signing and credential helpers differ per machine.
+# Put them in ~/.config/git/local (untracked).
+[include]
+  path = local
